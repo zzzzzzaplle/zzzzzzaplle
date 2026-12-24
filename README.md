@@ -19,7 +19,7 @@
 iEcoreGen combines model-driven engineering (MDE), template-based generation, and large language models to generate project-level Java code. The approach uses structured models and operation specifications to guide LLM-based implementation.
 
 **Research resources:**  
-[GitHub · iEcoreGen](https://github.com/zzzzzzaplle/iEcoreGen) · [Zenodo · Replication package (EcoreGenTL)](https://zenodo.org/records/24300356)
+[GitHub · iEcoreGen](https://github.com/zzzzzzaplle/iEcoreGen) *(update pending)* · [Zenodo · Replication package (EcoreGenTL)](https://zenodo.org/records/24300356)
 
 ## 🔬 Research interests
 
